@@ -110,5 +110,4 @@ class _ContactPageState extends State<ContactPage> {
       ),
     );
   }
-
 }
